@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { History } from 'lucide-react';
 import Display from './Display';
 import Keypad from './Keypad';

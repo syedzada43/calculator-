@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import Calculator from './components/Calculator';
 import HistorySidebar from './components/HistorySidebar';
 
